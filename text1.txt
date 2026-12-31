@@ -1,4 +1,2 @@
 main
 gitversion
-githhub
-git action
